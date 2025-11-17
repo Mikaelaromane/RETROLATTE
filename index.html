@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Retrolatte</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="menu-header">
+        <h1 class="logo-text">RETROLATTE</h1>
+        <div class="menu-title-box">
+            <span class="menu-text">MENÚ</span>
+        </div>
+    </header>
+
+    <main class="menu-container">
+        
+        <section class="menu-section">
+            <h2 class="section-title">✨ Postres Clásicos</h2>
+            <div class="menu-grid">
+                
+                <div class="menu-item" data-description="Galletas de mantequilla con diferentes diseños.">
+                    <img src="1 Galletas.png" alt="Galletas de Retrolatte">
+                    <div class="item-info">
+                        <h3>Galletas</h3>
+                </article>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-description="Cremoso Tiramisú con un decorado de cacao intenso y mini chocolates.">
+                    <img src="2 Tiramisu.png" alt="Tiramisú de Retrolatte">
+                    <div class="item-info">
+                        <h3>Tiramisú</h3>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-description="Waffles dorados, con bayas frescas, con crema y un toque de miel.">
+                    <img src="3 waffles.png" alt="Waffles de Retrolatte">
+                    <div class="item-info">
+                        <h3>Waffles</h3>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        
+        <section class="menu-section">
+            <h2 class="section-title">☕ Especialidades y Caprichos</h2>
+            <div class="menu-grid">
+                
+                <div class="menu-item" data-description="Trufas de chocolate oscuro, cubiertas con un poco de coco.">
+                    <img src="4 Trufas.png" alt="Trufas de Retrolatte">
+                    <div class="item-info">
+                        <h3>Trufas</h3>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-description="Finos crepes rellenos de crema dulce y frambuesas.">
+                    <img src="5 Crepes.png" alt="Crepes de Retrolatte">
+                    <div class="item-info">
+                        <h3>Crepes</h3>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-description="Postre en capas con crema y sabores auténticos.">
+                    <img src="6 Cuchareables.png" alt="Cuchareables de Retrolatte">
+                    <div class="item-info">
+                        <h3>Cuchareables</h3>
+                    </div>
+                </div>
+
+                <div class="menu-item wide-item" data-description="Café Capuchino con latte, con un diseño exclusivo.">
+                    <img src="7 Capuchino .png" alt="Capuchino de Retrolatte">
+                    <div class="item-info">
+                        <h3>Capuchino</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section">
+            <h2 class="section-title">🥤 Bebidas</h2>
+            <div class="menu-grid">
+                
+                <div class="menu-item wide-item" data-description="Bebida espumosa de leche con una sensación fresca.">
+                    <img src="8 Jugos de leche.png" alt="Jugo de Leche de Retrolatte">
+                    <div class="item-info">
+                        <h3>Jugos de Leche</h3>
+                    </div>
+                </div>
+
+                <div class="menu-item wide-item" data-description="Una variedad extensa de refrescos. (Coca-Cola, Fanta, Pepsi)">
+                    <img src="9 Refrescos.png" alt="Refrescos de Retrolatte">
+                    <div class="item-info">
+                        <h3>Refrescos</h3>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    
+    <div id="description-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h4 id="modal-title"></h4>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
